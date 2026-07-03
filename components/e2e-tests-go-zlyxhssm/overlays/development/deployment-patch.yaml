@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: artifactory-docker-artifactory-jcr2.apps.rosa.rhtap-services.xmdt.p3.openshiftapps.com/rhtap/e2e-tests-go-zlyxhssm:github-c2b8e09af083198db0084fc1224b13a71ad4fc12
+        - image: artifactory-docker-artifactory-jcr2.apps.rosa.rhtap-services.xmdt.p3.openshiftapps.com/rhtap/e2e-tests-go-zlyxhssm:github-6dd3f8a5910d3c167a6ee49cd822224809c051b5
           name: container-image
